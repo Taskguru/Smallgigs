@@ -1,0 +1,8 @@
+{
+  "name": "MicroGigs",
+  "description": "A premier micro-task earning platform connecting advertisers with users. complete social media tasks to earn, or post tasks to grow your reach.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
